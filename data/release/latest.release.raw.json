@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/Zhengqbbb/cz-git/releases/374779479",
-  "assets_url": "https://api.github.com/repos/Zhengqbbb/cz-git/releases/374779479/assets",
-  "upload_url": "https://uploads.github.com/repos/Zhengqbbb/cz-git/releases/374779479/assets{?name,label}",
-  "html_url": "https://github.com/Zhengqbbb/cz-git/releases/tag/v1.14.0",
-  "id": 374779479,
+  "url": "https://api.github.com/repos/Zhengqbbb/cz-git/releases/461421548",
+  "assets_url": "https://api.github.com/repos/Zhengqbbb/cz-git/releases/461421548/assets",
+  "upload_url": "https://uploads.github.com/repos/Zhengqbbb/cz-git/releases/461421548/assets{?name,label}",
+  "html_url": "https://github.com/Zhengqbbb/cz-git/releases/tag/v1.14.1",
+  "id": 461421548,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOG2LwOc4WVq5X",
-  "tag_name": "v1.14.0",
+  "node_id": "RE_kwDOG2LwOc4bgLvs",
+  "tag_name": "v1.14.1",
   "target_commitish": "main",
-  "name": "v1.14.0",
+  "name": "v1.14.1",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-08-22T02:43:34Z",
-  "updated_at": "2026-08-22T02:43:50Z",
-  "published_at": "2026-08-22T02:43:50Z",
+  "created_at": "2026-11-28T08:48:35Z",
+  "updated_at": "2026-11-28T08:48:56Z",
+  "published_at": "2026-11-28T08:48:56Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/Zhengqbbb/cz-git/tarball/v1.14.0",
-  "zipball_url": "https://api.github.com/repos/Zhengqbbb/cz-git/zipball/v1.14.0",
+  "tarball_url": "https://api.github.com/repos/Zhengqbbb/cz-git/tarball/v1.14.1",
+  "zipball_url": "https://api.github.com/repos/Zhengqbbb/cz-git/zipball/v1.14.1",
   "body": "Please refer to [CHANGELOG.md](https://github.com/Zhengqbbb/cz-git/blob/main/CHANGELOG.md) for details."
 }
