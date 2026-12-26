@@ -14,12 +14,12 @@ x install cz-git
 
 ## Code insight
 
-Total: **17,669** lines of code across **135** files in the top 5 languages.
+Total: **17,675** lines of code across **135** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 9,487 | 4 | 950 | 3 |
-| TypeScript | 5,540 | 1,442 | 798 | 79 |
+| TypeScript | 5,546 | 1,444 | 799 | 79 |
 | Json | 1,514 | 0 | 0 | 24 |
 | JavaScript | 1,061 | 15 | 23 | 28 |
 | Svg | 46 | 1 | 0 | 1 |
@@ -33,26 +33,26 @@ Total: **17,669** lines of code across **135** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.14.1` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 1,547 · **Forks**: 54 · **Open issues**: 130 · **Contributors**: 18
+- **Stars**: 1,547 · **Forks**: 55 · **Open issues**: 130 · **Contributors**: 19
 
 ## Totals (cumulative)
 
-- **Releases**: 67 · **Merged PRs**: 70 · **Open PRs**: 1 · **Closed issues**: 130 · **Open issues**: 0 · **Commits**: 940
+- **Releases**: 67 · **Merged PRs**: 71 · **Open PRs**: 1 · **Closed issues**: 130 · **Open issues**: 0 · **Commits**: 941
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 0 | 1 | 1 | 0 | 2 |
-| last60d | 2026-10-26 | 1 | 1 | 1 | 2 | 0 | 2 |
-| 90d | 2026-09-26 | 1 | 1 | 1 | 2 | 0 | 2 |
-| last180d | 2026-06-28 | 3 | 3 | 1 | 6 | 0 | 7 |
-| 360d | 2025-12-30 | 5 | 5 | 1 | 12 | 0 | 11 |
-| last720d | 2025-01-04 | 8 | 10 | 1 | 30 | 0 | 26 |
+| 30d | 2026-11-26 | 1 | 1 | 1 | 1 | 0 | 3 |
+| last60d | 2026-10-27 | 1 | 2 | 1 | 2 | 0 | 3 |
+| 90d | 2026-09-27 | 1 | 2 | 1 | 2 | 0 | 3 |
+| last180d | 2026-06-29 | 3 | 4 | 1 | 6 | 0 | 8 |
+| 360d | 2025-12-31 | 5 | 6 | 1 | 12 | 0 | 12 |
+| last720d | 2025-01-05 | 8 | 11 | 1 | 29 | 0 | 27 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for cz-git lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:31:34Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:17:42Z._
