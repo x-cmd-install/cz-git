@@ -37,7 +37,7 @@ Total: **17,675** lines of code across **135** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,546 · **Forks**: 55 · **Open issues**: 130 · **Contributors**: 19
+- **Stars**: 1,545 · **Forks**: 55 · **Open issues**: 130 · **Contributors**: 19
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **17,675** lines of code across **135** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 1 | 1 | 1 | 0 | 2 |
-| last60d | 2026-10-29 | 2 | 2 | 1 | 2 | 0 | 4 |
-| 90d | 2026-09-29 | 2 | 2 | 1 | 2 | 0 | 4 |
-| last180d | 2026-07-01 | 4 | 4 | 1 | 6 | 0 | 9 |
-| 360d | 2026-01-02 | 6 | 6 | 1 | 12 | 0 | 13 |
-| last720d | 2025-01-07 | 9 | 11 | 1 | 29 | 0 | 28 |
+| 30d | 2026-11-29 | 1 | 1 | 1 | 0 | 0 | 2 |
+| last60d | 2026-10-30 | 2 | 2 | 1 | 2 | 0 | 4 |
+| 90d | 2026-09-30 | 2 | 2 | 1 | 2 | 0 | 4 |
+| last180d | 2026-07-02 | 4 | 4 | 1 | 6 | 0 | 9 |
+| 360d | 2026-01-03 | 6 | 6 | 1 | 12 | 0 | 13 |
+| last720d | 2025-01-08 | 9 | 11 | 1 | 29 | 0 | 28 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for cz-git lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:00:22Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:27:52Z._
